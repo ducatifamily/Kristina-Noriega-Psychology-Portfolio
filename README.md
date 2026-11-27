@@ -1,13 +1,26 @@
-# Kristina M. Noriega | Psychology Teaching Portfolio
+# Dr. Kristina M. Noriega | Teaching Portfolio
 
-A static portfolio covering applied psychology teaching, doctoral research instruction, and curriculum design.
+## Preview
 
-## Preview locally
+Extract the ZIP first. Open index.html in the extracted folder. Keep
+teaching-assets alongside index.html. The site has no build dependencies.
 
-Run `python3 -m http.server 8000 --directory public` and open http://localhost:8000.
+## Upload to GitHub
+
+Upload the extracted files and the teaching-assets folder to the repository
+root. The repository file list should show index.html, render.yaml,
+README.md, and teaching-assets. Commit to the branch your host deploys.
 
 ## Deploy on Render
 
-Push this folder's contents to the root of a GitHub repository. In Render, create a Blueprint from that repository to use the included `render.yaml`. For manual setup, create a Static Site, leave Root Directory blank, set Build Command to `true`, and set Publish Directory to `public`.
+Use the included render.yaml when creating a Blueprint. For a manually
+configured Static Site, select the GitHub repository and deploy branch.
+Leave Root Directory blank, set Build Command to true, and set Publish
+Directory to . (a single period). On an existing Render service, update
+Publish Directory from public to . before redeploying.
 
-The site includes the supplied headshot, expandable faculty roles, a psychology evidence-check activity, and a browser print view for the résumé. No build dependencies are required. For an existing Render deployment linked to GitHub, commit the extracted files at the existing repository root and push to the deploy branch.
+## GitHub Pages
+
+In the repository's Pages settings, select Deploy from a branch, choose
+the branch containing the files, and select /(root). Include .nojekyll
+when copying the extracted files.

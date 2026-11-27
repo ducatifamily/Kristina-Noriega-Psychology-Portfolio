@@ -3,4 +3,4 @@ services:
     name: noriega-psychology-teaching
     runtime: static
     buildCommand: "true"
-    staticPublishPath: ./public
+    staticPublishPath: .
