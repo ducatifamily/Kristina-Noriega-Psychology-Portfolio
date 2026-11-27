@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: noriega-psychology-teaching
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: ./public
